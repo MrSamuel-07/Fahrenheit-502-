@@ -1,0 +1,6 @@
+{
+  "name": "Fahrenheit 502 Heating & Cooling",
+  "description": "Fahrenheit 502 Heating & Cooling in Taylorsville, KY. Owner-operator Kyle Gutterman. Open 24 hours. Call or text 502-744-9750.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
